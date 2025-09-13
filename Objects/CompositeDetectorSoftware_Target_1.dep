@@ -1,0 +1,585 @@
+Dependencies for Project 'CompositeDetectorSoftware', Target 'Target_1': (DO NOT MODIFY !)
+CompilerVersion: 5060960::V5.06 update 7 (build 960)::.\ARMCC
+F (.\Firmware\CMSIS\GD\GD32F4xx\Source\ARM\startup_gd32f407_427.s)(0x67A458EF)(--cpu Cortex-M4.fp.sp -g --apcs=interwork -ID:\Keil_v5\ARM\Packs\GigaDevice\GD32F4xx_DFP\3.2.0\Device\F4XX\Include--pd "__UVISION_VERSION SETA 541" --pd "GD32F407 SETA 1"--list .\listings\startup_gd32f407_427.lst --xref -o .\objects\startup_gd32f407_427.o --depend .\objects\startup_gd32f407_427.d)
+F (.\Firmware\GD32F4xx_standard_peripheral\Source\gd32f4xx_rcu.c)(0x67A458EF)(--c99 --gnu -c --cpu Cortex-M4.fp.sp -g -O0 --apcs=interwork --split_sections -I .\Firmware\CMSIS -I .\Firmware\CMSIS\GD\GD32F4xx\Include -I .\Main -I .\Firmware\GD32F4xx_standard_peripheral\Include -I .\System -I .\Device-ID:\Keil_v5\ARM\Packs\GigaDevice\GD32F4xx_DFP\3.2.0\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F407 -DGD32F407-o .\objects\gd32f4xx_rcu.o --omf_browse .\objects\gd32f4xx_rcu.crf --depend .\objects\gd32f4xx_rcu.d)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_rcu.h)(0x67A458EE)
+I (.\Firmware\CMSIS\GD\GD32F4xx\Include\gd32f4xx.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cm4.h)(0x67A458EF)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (.\Firmware\CMSIS\core_cmInstr.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cmFunc.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cm4_simd.h)(0x67A458EF)
+I (.\Firmware\CMSIS\GD\GD32F4xx\Include\system_gd32f4xx.h)(0x67A458EF)
+I (.\Main\gd32f4xx_libopt.h)(0x6805D749)
+I (.\Main\RTE_Components.h)(0x680A2719)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_adc.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_can.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_dbg.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_dma.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_fmc.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_gpio.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_misc.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_pmu.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_timer.h)(0x67A458EE)
+F (.\Firmware\GD32F4xx_standard_peripheral\Source\gd32f4xx_gpio.c)(0x67A458EF)(--c99 --gnu -c --cpu Cortex-M4.fp.sp -g -O0 --apcs=interwork --split_sections -I .\Firmware\CMSIS -I .\Firmware\CMSIS\GD\GD32F4xx\Include -I .\Main -I .\Firmware\GD32F4xx_standard_peripheral\Include -I .\System -I .\Device-ID:\Keil_v5\ARM\Packs\GigaDevice\GD32F4xx_DFP\3.2.0\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F407 -DGD32F407-o .\objects\gd32f4xx_gpio.o --omf_browse .\objects\gd32f4xx_gpio.crf --depend .\objects\gd32f4xx_gpio.d)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_gpio.h)(0x67A458EE)
+I (.\Firmware\CMSIS\GD\GD32F4xx\Include\gd32f4xx.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cm4.h)(0x67A458EF)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (.\Firmware\CMSIS\core_cmInstr.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cmFunc.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cm4_simd.h)(0x67A458EF)
+I (.\Firmware\CMSIS\GD\GD32F4xx\Include\system_gd32f4xx.h)(0x67A458EF)
+I (.\Main\gd32f4xx_libopt.h)(0x6805D749)
+I (.\Main\RTE_Components.h)(0x680A2719)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_adc.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_can.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_dbg.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_dma.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_fmc.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_misc.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_pmu.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_rcu.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_timer.h)(0x67A458EE)
+F (.\Firmware\GD32F4xx_standard_peripheral\Source\gd32f4xx_pmu.c)(0x67A458EF)(--c99 --gnu -c --cpu Cortex-M4.fp.sp -g -O0 --apcs=interwork --split_sections -I .\Firmware\CMSIS -I .\Firmware\CMSIS\GD\GD32F4xx\Include -I .\Main -I .\Firmware\GD32F4xx_standard_peripheral\Include -I .\System -I .\Device-ID:\Keil_v5\ARM\Packs\GigaDevice\GD32F4xx_DFP\3.2.0\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F407 -DGD32F407-o .\objects\gd32f4xx_pmu.o --omf_browse .\objects\gd32f4xx_pmu.crf --depend .\objects\gd32f4xx_pmu.d)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_pmu.h)(0x67A458EE)
+I (.\Firmware\CMSIS\GD\GD32F4xx\Include\gd32f4xx.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cm4.h)(0x67A458EF)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (.\Firmware\CMSIS\core_cmInstr.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cmFunc.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cm4_simd.h)(0x67A458EF)
+I (.\Firmware\CMSIS\GD\GD32F4xx\Include\system_gd32f4xx.h)(0x67A458EF)
+I (.\Main\gd32f4xx_libopt.h)(0x6805D749)
+I (.\Main\RTE_Components.h)(0x680A2719)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_adc.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_can.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_dbg.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_dma.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_fmc.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_gpio.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_misc.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_rcu.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_timer.h)(0x67A458EE)
+F (.\Firmware\GD32F4xx_standard_peripheral\Source\gd32f4xx_adc.c)(0x67A458EF)(--c99 --gnu -c --cpu Cortex-M4.fp.sp -g -O0 --apcs=interwork --split_sections -I .\Firmware\CMSIS -I .\Firmware\CMSIS\GD\GD32F4xx\Include -I .\Main -I .\Firmware\GD32F4xx_standard_peripheral\Include -I .\System -I .\Device-ID:\Keil_v5\ARM\Packs\GigaDevice\GD32F4xx_DFP\3.2.0\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F407 -DGD32F407-o .\objects\gd32f4xx_adc.o --omf_browse .\objects\gd32f4xx_adc.crf --depend .\objects\gd32f4xx_adc.d)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_adc.h)(0x67A458EE)
+I (.\Firmware\CMSIS\GD\GD32F4xx\Include\gd32f4xx.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cm4.h)(0x67A458EF)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (.\Firmware\CMSIS\core_cmInstr.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cmFunc.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cm4_simd.h)(0x67A458EF)
+I (.\Firmware\CMSIS\GD\GD32F4xx\Include\system_gd32f4xx.h)(0x67A458EF)
+I (.\Main\gd32f4xx_libopt.h)(0x6805D749)
+I (.\Main\RTE_Components.h)(0x680A2719)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_can.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_dbg.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_dma.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_fmc.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_gpio.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_misc.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_pmu.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_rcu.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_timer.h)(0x67A458EE)
+F (.\Firmware\GD32F4xx_standard_peripheral\Source\gd32f4xx_can.c)(0x67A458EF)(--c99 --gnu -c --cpu Cortex-M4.fp.sp -g -O0 --apcs=interwork --split_sections -I .\Firmware\CMSIS -I .\Firmware\CMSIS\GD\GD32F4xx\Include -I .\Main -I .\Firmware\GD32F4xx_standard_peripheral\Include -I .\System -I .\Device-ID:\Keil_v5\ARM\Packs\GigaDevice\GD32F4xx_DFP\3.2.0\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F407 -DGD32F407-o .\objects\gd32f4xx_can.o --omf_browse .\objects\gd32f4xx_can.crf --depend .\objects\gd32f4xx_can.d)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_can.h)(0x67A458EE)
+I (.\Firmware\CMSIS\GD\GD32F4xx\Include\gd32f4xx.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cm4.h)(0x67A458EF)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (.\Firmware\CMSIS\core_cmInstr.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cmFunc.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cm4_simd.h)(0x67A458EF)
+I (.\Firmware\CMSIS\GD\GD32F4xx\Include\system_gd32f4xx.h)(0x67A458EF)
+I (.\Main\gd32f4xx_libopt.h)(0x6805D749)
+I (.\Main\RTE_Components.h)(0x680A2719)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_adc.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_dbg.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_dma.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_fmc.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_gpio.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_misc.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_pmu.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_rcu.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_timer.h)(0x67A458EE)
+I (D:\Keil_v5\ARM\ARMCC\include\stdlib.h)(0x5E8E3CC2)
+F (.\Firmware\GD32F4xx_standard_peripheral\Source\gd32f4xx_dma.c)(0x67A458EF)(--c99 --gnu -c --cpu Cortex-M4.fp.sp -g -O0 --apcs=interwork --split_sections -I .\Firmware\CMSIS -I .\Firmware\CMSIS\GD\GD32F4xx\Include -I .\Main -I .\Firmware\GD32F4xx_standard_peripheral\Include -I .\System -I .\Device-ID:\Keil_v5\ARM\Packs\GigaDevice\GD32F4xx_DFP\3.2.0\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F407 -DGD32F407-o .\objects\gd32f4xx_dma.o --omf_browse .\objects\gd32f4xx_dma.crf --depend .\objects\gd32f4xx_dma.d)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_dma.h)(0x67A458EE)
+I (.\Firmware\CMSIS\GD\GD32F4xx\Include\gd32f4xx.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cm4.h)(0x67A458EF)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (.\Firmware\CMSIS\core_cmInstr.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cmFunc.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cm4_simd.h)(0x67A458EF)
+I (.\Firmware\CMSIS\GD\GD32F4xx\Include\system_gd32f4xx.h)(0x67A458EF)
+I (.\Main\gd32f4xx_libopt.h)(0x6805D749)
+I (.\Main\RTE_Components.h)(0x680A2719)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_adc.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_can.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_dbg.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_fmc.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_gpio.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_misc.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_pmu.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_rcu.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_timer.h)(0x67A458EE)
+F (.\Firmware\GD32F4xx_standard_peripheral\Source\gd32f4xx_timer.c)(0x67A458EF)(--c99 --gnu -c --cpu Cortex-M4.fp.sp -g -O0 --apcs=interwork --split_sections -I .\Firmware\CMSIS -I .\Firmware\CMSIS\GD\GD32F4xx\Include -I .\Main -I .\Firmware\GD32F4xx_standard_peripheral\Include -I .\System -I .\Device-ID:\Keil_v5\ARM\Packs\GigaDevice\GD32F4xx_DFP\3.2.0\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F407 -DGD32F407-o .\objects\gd32f4xx_timer.o --omf_browse .\objects\gd32f4xx_timer.crf --depend .\objects\gd32f4xx_timer.d)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_timer.h)(0x67A458EE)
+I (.\Firmware\CMSIS\GD\GD32F4xx\Include\gd32f4xx.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cm4.h)(0x67A458EF)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (.\Firmware\CMSIS\core_cmInstr.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cmFunc.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cm4_simd.h)(0x67A458EF)
+I (.\Firmware\CMSIS\GD\GD32F4xx\Include\system_gd32f4xx.h)(0x67A458EF)
+I (.\Main\gd32f4xx_libopt.h)(0x6805D749)
+I (.\Main\RTE_Components.h)(0x680A2719)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_adc.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_can.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_dbg.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_dma.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_fmc.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_gpio.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_misc.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_pmu.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_rcu.h)(0x67A458EE)
+F (.\Firmware\GD32F4xx_standard_peripheral\Source\gd32f4xx_dbg.c)(0x67A458EF)(--c99 --gnu -c --cpu Cortex-M4.fp.sp -g -O0 --apcs=interwork --split_sections -I .\Firmware\CMSIS -I .\Firmware\CMSIS\GD\GD32F4xx\Include -I .\Main -I .\Firmware\GD32F4xx_standard_peripheral\Include -I .\System -I .\Device-ID:\Keil_v5\ARM\Packs\GigaDevice\GD32F4xx_DFP\3.2.0\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F407 -DGD32F407-o .\objects\gd32f4xx_dbg.o --omf_browse .\objects\gd32f4xx_dbg.crf --depend .\objects\gd32f4xx_dbg.d)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_dbg.h)(0x67A458EE)
+I (.\Firmware\CMSIS\GD\GD32F4xx\Include\gd32f4xx.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cm4.h)(0x67A458EF)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (.\Firmware\CMSIS\core_cmInstr.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cmFunc.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cm4_simd.h)(0x67A458EF)
+I (.\Firmware\CMSIS\GD\GD32F4xx\Include\system_gd32f4xx.h)(0x67A458EF)
+I (.\Main\gd32f4xx_libopt.h)(0x6805D749)
+I (.\Main\RTE_Components.h)(0x680A2719)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_adc.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_can.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_dma.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_fmc.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_gpio.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_misc.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_pmu.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_rcu.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_timer.h)(0x67A458EE)
+F (.\Firmware\GD32F4xx_standard_peripheral\Source\gd32f4xx_misc.c)(0x67A458EF)(--c99 --gnu -c --cpu Cortex-M4.fp.sp -g -O0 --apcs=interwork --split_sections -I .\Firmware\CMSIS -I .\Firmware\CMSIS\GD\GD32F4xx\Include -I .\Main -I .\Firmware\GD32F4xx_standard_peripheral\Include -I .\System -I .\Device-ID:\Keil_v5\ARM\Packs\GigaDevice\GD32F4xx_DFP\3.2.0\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F407 -DGD32F407-o .\objects\gd32f4xx_misc.o --omf_browse .\objects\gd32f4xx_misc.crf --depend .\objects\gd32f4xx_misc.d)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_misc.h)(0x67A458EE)
+I (.\Firmware\CMSIS\GD\GD32F4xx\Include\gd32f4xx.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cm4.h)(0x67A458EF)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (.\Firmware\CMSIS\core_cmInstr.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cmFunc.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cm4_simd.h)(0x67A458EF)
+I (.\Firmware\CMSIS\GD\GD32F4xx\Include\system_gd32f4xx.h)(0x67A458EF)
+I (.\Main\gd32f4xx_libopt.h)(0x6805D749)
+I (.\Main\RTE_Components.h)(0x680A2719)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_adc.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_can.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_dbg.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_dma.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_fmc.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_gpio.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_pmu.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_rcu.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_timer.h)(0x67A458EE)
+F (.\Firmware\GD32F4xx_standard_peripheral\Source\gd32f4xx_fmc.c)(0x67A458EF)(--c99 --gnu -c --cpu Cortex-M4.fp.sp -g -O0 --apcs=interwork --split_sections -I .\Firmware\CMSIS -I .\Firmware\CMSIS\GD\GD32F4xx\Include -I .\Main -I .\Firmware\GD32F4xx_standard_peripheral\Include -I .\System -I .\Device-ID:\Keil_v5\ARM\Packs\GigaDevice\GD32F4xx_DFP\3.2.0\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F407 -DGD32F407-o .\objects\gd32f4xx_fmc.o --omf_browse .\objects\gd32f4xx_fmc.crf --depend .\objects\gd32f4xx_fmc.d)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_fmc.h)(0x67A458EE)
+I (.\Firmware\CMSIS\GD\GD32F4xx\Include\gd32f4xx.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cm4.h)(0x67A458EF)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (.\Firmware\CMSIS\core_cmInstr.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cmFunc.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cm4_simd.h)(0x67A458EF)
+I (.\Firmware\CMSIS\GD\GD32F4xx\Include\system_gd32f4xx.h)(0x67A458EF)
+I (.\Main\gd32f4xx_libopt.h)(0x6805D749)
+I (.\Main\RTE_Components.h)(0x680A2719)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_adc.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_can.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_dbg.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_dma.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_gpio.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_misc.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_pmu.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_rcu.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_timer.h)(0x67A458EE)
+F (.\System\gd32f4xx_it.c)(0x6819FA1A)(--c99 --gnu -c --cpu Cortex-M4.fp.sp -g -O0 --apcs=interwork --split_sections -I .\Firmware\CMSIS -I .\Firmware\CMSIS\GD\GD32F4xx\Include -I .\Main -I .\Firmware\GD32F4xx_standard_peripheral\Include -I .\System -I .\Device-ID:\Keil_v5\ARM\Packs\GigaDevice\GD32F4xx_DFP\3.2.0\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F407 -DGD32F407-o .\objects\gd32f4xx_it.o --omf_browse .\objects\gd32f4xx_it.crf --depend .\objects\gd32f4xx_it.d)
+I (System\gd32f4xx_it.h)(0x67A458EE)
+I (.\Firmware\CMSIS\GD\GD32F4xx\Include\gd32f4xx.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cm4.h)(0x67A458EF)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (.\Firmware\CMSIS\core_cmInstr.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cmFunc.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cm4_simd.h)(0x67A458EF)
+I (.\Firmware\CMSIS\GD\GD32F4xx\Include\system_gd32f4xx.h)(0x67A458EF)
+I (.\Main\gd32f4xx_libopt.h)(0x6805D749)
+I (.\Main\RTE_Components.h)(0x680A2719)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_adc.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_can.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_dbg.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_dma.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_fmc.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_gpio.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_misc.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_pmu.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_rcu.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_timer.h)(0x67A458EE)
+I (.\Main\main.h)(0x6809D93D)
+I (.\System\systick.h)(0x67A458EE)
+I (.\System\systask.h)(0x680623C3)
+I (.\System\system.h)(0x681EFFF0)
+I (D:\Keil_v5\ARM\ARMCC\include\string.h)(0x5E8E3CC2)
+I (.\Device\led.h)(0x6807009F)
+I (.\Device\smk_sensor.h)(0x6823F09A)
+I (.\Device\adc.h)(0x683973DE)
+I (.\Device\temperature_sensor.h)(0x681EFC7B)
+I (.\Device\si2c.h)(0x68074B11)
+I (.\Device\can.h)(0x68107865)
+I (.\Device\composite_detector.h)(0x68232C6C)
+I (.\Device\co_sensor.h)(0x683973E0)
+I (.\Device\log.h)(0x68C3FB94)
+F (.\System\systick.c)(0x67A458EE)(--c99 --gnu -c --cpu Cortex-M4.fp.sp -g -O0 --apcs=interwork --split_sections -I .\Firmware\CMSIS -I .\Firmware\CMSIS\GD\GD32F4xx\Include -I .\Main -I .\Firmware\GD32F4xx_standard_peripheral\Include -I .\System -I .\Device-ID:\Keil_v5\ARM\Packs\GigaDevice\GD32F4xx_DFP\3.2.0\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F407 -DGD32F407-o .\objects\systick.o --omf_browse .\objects\systick.crf --depend .\objects\systick.d)
+I (.\Firmware\CMSIS\GD\GD32F4xx\Include\gd32f4xx.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cm4.h)(0x67A458EF)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (.\Firmware\CMSIS\core_cmInstr.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cmFunc.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cm4_simd.h)(0x67A458EF)
+I (.\Firmware\CMSIS\GD\GD32F4xx\Include\system_gd32f4xx.h)(0x67A458EF)
+I (.\Main\gd32f4xx_libopt.h)(0x6805D749)
+I (.\Main\RTE_Components.h)(0x680A2719)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_adc.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_can.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_dbg.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_dma.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_fmc.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_gpio.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_misc.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_pmu.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_rcu.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_timer.h)(0x67A458EE)
+I (System\systick.h)(0x67A458EE)
+F (.\System\systask.c)(0x680623FF)(--c99 --gnu -c --cpu Cortex-M4.fp.sp -g -O0 --apcs=interwork --split_sections -I .\Firmware\CMSIS -I .\Firmware\CMSIS\GD\GD32F4xx\Include -I .\Main -I .\Firmware\GD32F4xx_standard_peripheral\Include -I .\System -I .\Device-ID:\Keil_v5\ARM\Packs\GigaDevice\GD32F4xx_DFP\3.2.0\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F407 -DGD32F407-o .\objects\systask.o --omf_browse .\objects\systask.crf --depend .\objects\systask.d)
+I (System\systask.h)(0x680623C3)
+I (System\system.h)(0x681EFFF0)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (D:\Keil_v5\ARM\ARMCC\include\string.h)(0x5E8E3CC2)
+I (System\systick.h)(0x67A458EE)
+I (.\Firmware\CMSIS\GD\GD32F4xx\Include\gd32f4xx.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cm4.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cmInstr.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cmFunc.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cm4_simd.h)(0x67A458EF)
+I (.\Firmware\CMSIS\GD\GD32F4xx\Include\system_gd32f4xx.h)(0x67A458EF)
+I (.\Main\gd32f4xx_libopt.h)(0x6805D749)
+I (.\Main\RTE_Components.h)(0x680A2719)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_adc.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_can.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_dbg.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_dma.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_fmc.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_gpio.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_misc.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_pmu.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_rcu.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_timer.h)(0x67A458EE)
+F (.\Main\main.c)(0x68C3FB94)(--c99 --gnu -c --cpu Cortex-M4.fp.sp -g -O0 --apcs=interwork --split_sections -I .\Firmware\CMSIS -I .\Firmware\CMSIS\GD\GD32F4xx\Include -I .\Main -I .\Firmware\GD32F4xx_standard_peripheral\Include -I .\System -I .\Device-ID:\Keil_v5\ARM\Packs\GigaDevice\GD32F4xx_DFP\3.2.0\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F407 -DGD32F407-o .\objects\main.o --omf_browse .\objects\main.crf --depend .\objects\main.d)
+I (Main\main.h)(0x6809D93D)
+I (.\System\systick.h)(0x67A458EE)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (.\System\systask.h)(0x680623C3)
+I (.\System\system.h)(0x681EFFF0)
+I (D:\Keil_v5\ARM\ARMCC\include\string.h)(0x5E8E3CC2)
+I (.\Firmware\CMSIS\GD\GD32F4xx\Include\gd32f4xx.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cm4.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cmInstr.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cmFunc.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cm4_simd.h)(0x67A458EF)
+I (.\Firmware\CMSIS\GD\GD32F4xx\Include\system_gd32f4xx.h)(0x67A458EF)
+I (.\Main\gd32f4xx_libopt.h)(0x6805D749)
+I (.\Main\RTE_Components.h)(0x680A2719)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_adc.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_can.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_dbg.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_dma.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_fmc.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_gpio.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_misc.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_pmu.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_rcu.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_timer.h)(0x67A458EE)
+I (.\Device\led.h)(0x6807009F)
+I (.\Device\smk_sensor.h)(0x6823F09A)
+I (.\Device\adc.h)(0x683973DE)
+I (.\Device\temperature_sensor.h)(0x681EFC7B)
+I (.\Device\si2c.h)(0x68074B11)
+I (.\Device\can.h)(0x68107865)
+I (.\Device\composite_detector.h)(0x68232C6C)
+I (.\Device\co_sensor.h)(0x683973E0)
+I (.\Device\log.h)(0x68C3FB94)
+F (.\Firmware\CMSIS\GD\GD32F4xx\Source\system_gd32f4xx.c)(0x680CBA38)(--c99 --gnu -c --cpu Cortex-M4.fp.sp -g -O0 --apcs=interwork --split_sections -I .\Firmware\CMSIS -I .\Firmware\CMSIS\GD\GD32F4xx\Include -I .\Main -I .\Firmware\GD32F4xx_standard_peripheral\Include -I .\System -I .\Device-ID:\Keil_v5\ARM\Packs\GigaDevice\GD32F4xx_DFP\3.2.0\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F407 -DGD32F407-o .\objects\system_gd32f4xx.o --omf_browse .\objects\system_gd32f4xx.crf --depend .\objects\system_gd32f4xx.d)
+I (.\Firmware\CMSIS\GD\GD32F4xx\Include\gd32f4xx.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cm4.h)(0x67A458EF)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (.\Firmware\CMSIS\core_cmInstr.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cmFunc.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cm4_simd.h)(0x67A458EF)
+I (.\Firmware\CMSIS\GD\GD32F4xx\Include\system_gd32f4xx.h)(0x67A458EF)
+I (.\Main\gd32f4xx_libopt.h)(0x6805D749)
+I (.\Main\RTE_Components.h)(0x680A2719)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_adc.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_can.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_dbg.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_dma.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_fmc.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_gpio.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_misc.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_pmu.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_rcu.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_timer.h)(0x67A458EE)
+F (.\Device\adc.c)(0x683973DC)(--c99 --gnu -c --cpu Cortex-M4.fp.sp -g -O0 --apcs=interwork --split_sections -I .\Firmware\CMSIS -I .\Firmware\CMSIS\GD\GD32F4xx\Include -I .\Main -I .\Firmware\GD32F4xx_standard_peripheral\Include -I .\System -I .\Device-ID:\Keil_v5\ARM\Packs\GigaDevice\GD32F4xx_DFP\3.2.0\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F407 -DGD32F407-o .\objects\adc.o --omf_browse .\objects\adc.crf --depend .\objects\adc.d)
+I (Device\adc.h)(0x683973DE)
+I (.\System\system.h)(0x681EFFF0)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (D:\Keil_v5\ARM\ARMCC\include\string.h)(0x5E8E3CC2)
+I (.\System\systick.h)(0x67A458EE)
+I (.\Firmware\CMSIS\GD\GD32F4xx\Include\gd32f4xx.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cm4.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cmInstr.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cmFunc.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cm4_simd.h)(0x67A458EF)
+I (.\Firmware\CMSIS\GD\GD32F4xx\Include\system_gd32f4xx.h)(0x67A458EF)
+I (.\Main\gd32f4xx_libopt.h)(0x6805D749)
+I (.\Main\RTE_Components.h)(0x680A2719)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_adc.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_can.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_dbg.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_dma.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_fmc.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_gpio.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_misc.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_pmu.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_rcu.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_timer.h)(0x67A458EE)
+F (.\Device\si2c.c)(0x680A1740)(--c99 --gnu -c --cpu Cortex-M4.fp.sp -g -O0 --apcs=interwork --split_sections -I .\Firmware\CMSIS -I .\Firmware\CMSIS\GD\GD32F4xx\Include -I .\Main -I .\Firmware\GD32F4xx_standard_peripheral\Include -I .\System -I .\Device-ID:\Keil_v5\ARM\Packs\GigaDevice\GD32F4xx_DFP\3.2.0\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F407 -DGD32F407-o .\objects\si2c.o --omf_browse .\objects\si2c.crf --depend .\objects\si2c.d)
+I (Device\si2c.h)(0x68074B11)
+I (.\System\system.h)(0x681EFFF0)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (D:\Keil_v5\ARM\ARMCC\include\string.h)(0x5E8E3CC2)
+I (.\System\systick.h)(0x67A458EE)
+I (.\Firmware\CMSIS\GD\GD32F4xx\Include\gd32f4xx.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cm4.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cmInstr.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cmFunc.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cm4_simd.h)(0x67A458EF)
+I (.\Firmware\CMSIS\GD\GD32F4xx\Include\system_gd32f4xx.h)(0x67A458EF)
+I (.\Main\gd32f4xx_libopt.h)(0x6805D749)
+I (.\Main\RTE_Components.h)(0x680A2719)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_adc.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_can.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_dbg.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_dma.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_fmc.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_gpio.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_misc.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_pmu.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_rcu.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_timer.h)(0x67A458EE)
+F (.\Device\led.c)(0x680772A0)(--c99 --gnu -c --cpu Cortex-M4.fp.sp -g -O0 --apcs=interwork --split_sections -I .\Firmware\CMSIS -I .\Firmware\CMSIS\GD\GD32F4xx\Include -I .\Main -I .\Firmware\GD32F4xx_standard_peripheral\Include -I .\System -I .\Device-ID:\Keil_v5\ARM\Packs\GigaDevice\GD32F4xx_DFP\3.2.0\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F407 -DGD32F407-o .\objects\led.o --omf_browse .\objects\led.crf --depend .\objects\led.d)
+I (Device\led.h)(0x6807009F)
+I (.\System\system.h)(0x681EFFF0)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (D:\Keil_v5\ARM\ARMCC\include\string.h)(0x5E8E3CC2)
+I (.\System\systick.h)(0x67A458EE)
+I (.\Firmware\CMSIS\GD\GD32F4xx\Include\gd32f4xx.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cm4.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cmInstr.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cmFunc.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cm4_simd.h)(0x67A458EF)
+I (.\Firmware\CMSIS\GD\GD32F4xx\Include\system_gd32f4xx.h)(0x67A458EF)
+I (.\Main\gd32f4xx_libopt.h)(0x6805D749)
+I (.\Main\RTE_Components.h)(0x680A2719)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_adc.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_can.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_dbg.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_dma.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_fmc.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_gpio.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_misc.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_pmu.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_rcu.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_timer.h)(0x67A458EE)
+F (.\Device\temperature_sensor.c)(0x68232C6A)(--c99 --gnu -c --cpu Cortex-M4.fp.sp -g -O0 --apcs=interwork --split_sections -I .\Firmware\CMSIS -I .\Firmware\CMSIS\GD\GD32F4xx\Include -I .\Main -I .\Firmware\GD32F4xx_standard_peripheral\Include -I .\System -I .\Device-ID:\Keil_v5\ARM\Packs\GigaDevice\GD32F4xx_DFP\3.2.0\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F407 -DGD32F407-o .\objects\temperature_sensor.o --omf_browse .\objects\temperature_sensor.crf --depend .\objects\temperature_sensor.d)
+I (Device\temperature_sensor.h)(0x681EFC7B)
+I (.\System\system.h)(0x681EFFF0)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (D:\Keil_v5\ARM\ARMCC\include\string.h)(0x5E8E3CC2)
+I (.\System\systick.h)(0x67A458EE)
+I (.\Firmware\CMSIS\GD\GD32F4xx\Include\gd32f4xx.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cm4.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cmInstr.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cmFunc.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cm4_simd.h)(0x67A458EF)
+I (.\Firmware\CMSIS\GD\GD32F4xx\Include\system_gd32f4xx.h)(0x67A458EF)
+I (.\Main\gd32f4xx_libopt.h)(0x6805D749)
+I (.\Main\RTE_Components.h)(0x680A2719)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_adc.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_can.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_dbg.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_dma.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_fmc.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_gpio.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_misc.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_pmu.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_rcu.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_timer.h)(0x67A458EE)
+I (Device\si2c.h)(0x68074B11)
+F (.\Device\co_sensor.c)(0x68390A67)(--c99 --gnu -c --cpu Cortex-M4.fp.sp -g -O0 --apcs=interwork --split_sections -I .\Firmware\CMSIS -I .\Firmware\CMSIS\GD\GD32F4xx\Include -I .\Main -I .\Firmware\GD32F4xx_standard_peripheral\Include -I .\System -I .\Device-ID:\Keil_v5\ARM\Packs\GigaDevice\GD32F4xx_DFP\3.2.0\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F407 -DGD32F407-o .\objects\co_sensor.o --omf_browse .\objects\co_sensor.crf --depend .\objects\co_sensor.d)
+I (Device\co_sensor.h)(0x683973E0)
+I (.\System\system.h)(0x681EFFF0)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (D:\Keil_v5\ARM\ARMCC\include\string.h)(0x5E8E3CC2)
+I (.\System\systick.h)(0x67A458EE)
+I (.\Firmware\CMSIS\GD\GD32F4xx\Include\gd32f4xx.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cm4.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cmInstr.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cmFunc.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cm4_simd.h)(0x67A458EF)
+I (.\Firmware\CMSIS\GD\GD32F4xx\Include\system_gd32f4xx.h)(0x67A458EF)
+I (.\Main\gd32f4xx_libopt.h)(0x6805D749)
+I (.\Main\RTE_Components.h)(0x680A2719)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_adc.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_can.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_dbg.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_dma.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_fmc.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_gpio.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_misc.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_pmu.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_rcu.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_timer.h)(0x67A458EE)
+I (Device\adc.h)(0x683973DE)
+I (D:\Keil_v5\ARM\ARMCC\include\math.h)(0x5E8E3CC2)
+F (.\Device\smk_sensor.c)(0x68258943)(--c99 --gnu -c --cpu Cortex-M4.fp.sp -g -O0 --apcs=interwork --split_sections -I .\Firmware\CMSIS -I .\Firmware\CMSIS\GD\GD32F4xx\Include -I .\Main -I .\Firmware\GD32F4xx_standard_peripheral\Include -I .\System -I .\Device-ID:\Keil_v5\ARM\Packs\GigaDevice\GD32F4xx_DFP\3.2.0\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F407 -DGD32F407-o .\objects\smk_sensor.o --omf_browse .\objects\smk_sensor.crf --depend .\objects\smk_sensor.d)
+I (Device\smk_sensor.h)(0x6823F09A)
+I (.\System\system.h)(0x681EFFF0)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (D:\Keil_v5\ARM\ARMCC\include\string.h)(0x5E8E3CC2)
+I (.\System\systick.h)(0x67A458EE)
+I (.\Firmware\CMSIS\GD\GD32F4xx\Include\gd32f4xx.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cm4.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cmInstr.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cmFunc.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cm4_simd.h)(0x67A458EF)
+I (.\Firmware\CMSIS\GD\GD32F4xx\Include\system_gd32f4xx.h)(0x67A458EF)
+I (.\Main\gd32f4xx_libopt.h)(0x6805D749)
+I (.\Main\RTE_Components.h)(0x680A2719)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_adc.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_can.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_dbg.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_dma.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_fmc.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_gpio.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_misc.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_pmu.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_rcu.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_timer.h)(0x67A458EE)
+I (Device\adc.h)(0x683973DE)
+I (Device\can.h)(0x68107865)
+I (Device\composite_detector.h)(0x68232C6C)
+I (Device\co_sensor.h)(0x683973E0)
+I (Device\temperature_sensor.h)(0x681EFC7B)
+I (Device\si2c.h)(0x68074B11)
+I (Device\log.h)(0x68C3FB94)
+I (Device\led.h)(0x6807009F)
+F (.\Device\can.c)(0x6822E931)(--c99 --gnu -c --cpu Cortex-M4.fp.sp -g -O0 --apcs=interwork --split_sections -I .\Firmware\CMSIS -I .\Firmware\CMSIS\GD\GD32F4xx\Include -I .\Main -I .\Firmware\GD32F4xx_standard_peripheral\Include -I .\System -I .\Device-ID:\Keil_v5\ARM\Packs\GigaDevice\GD32F4xx_DFP\3.2.0\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F407 -DGD32F407-o .\objects\can.o --omf_browse .\objects\can.crf --depend .\objects\can.d)
+I (Device\can.h)(0x68107865)
+I (.\System\system.h)(0x681EFFF0)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (D:\Keil_v5\ARM\ARMCC\include\string.h)(0x5E8E3CC2)
+I (.\System\systick.h)(0x67A458EE)
+I (.\Firmware\CMSIS\GD\GD32F4xx\Include\gd32f4xx.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cm4.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cmInstr.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cmFunc.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cm4_simd.h)(0x67A458EF)
+I (.\Firmware\CMSIS\GD\GD32F4xx\Include\system_gd32f4xx.h)(0x67A458EF)
+I (.\Main\gd32f4xx_libopt.h)(0x6805D749)
+I (.\Main\RTE_Components.h)(0x680A2719)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_adc.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_can.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_dbg.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_dma.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_fmc.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_gpio.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_misc.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_pmu.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_rcu.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_timer.h)(0x67A458EE)
+I (Device\composite_detector.h)(0x68232C6C)
+I (Device\smk_sensor.h)(0x6823F09A)
+I (Device\adc.h)(0x683973DE)
+I (Device\co_sensor.h)(0x683973E0)
+I (Device\temperature_sensor.h)(0x681EFC7B)
+I (Device\si2c.h)(0x68074B11)
+I (Device\log.h)(0x68C3FB94)
+I (Device\led.h)(0x6807009F)
+F (.\Device\composite_detector.c)(0x6825885F)(--c99 --gnu -c --cpu Cortex-M4.fp.sp -g -O0 --apcs=interwork --split_sections -I .\Firmware\CMSIS -I .\Firmware\CMSIS\GD\GD32F4xx\Include -I .\Main -I .\Firmware\GD32F4xx_standard_peripheral\Include -I .\System -I .\Device-ID:\Keil_v5\ARM\Packs\GigaDevice\GD32F4xx_DFP\3.2.0\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F407 -DGD32F407-o .\objects\composite_detector.o --omf_browse .\objects\composite_detector.crf --depend .\objects\composite_detector.d)
+I (Device\composite_detector.h)(0x68232C6C)
+I (.\System\system.h)(0x681EFFF0)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (D:\Keil_v5\ARM\ARMCC\include\string.h)(0x5E8E3CC2)
+I (.\System\systick.h)(0x67A458EE)
+I (.\Firmware\CMSIS\GD\GD32F4xx\Include\gd32f4xx.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cm4.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cmInstr.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cmFunc.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cm4_simd.h)(0x67A458EF)
+I (.\Firmware\CMSIS\GD\GD32F4xx\Include\system_gd32f4xx.h)(0x67A458EF)
+I (.\Main\gd32f4xx_libopt.h)(0x6805D749)
+I (.\Main\RTE_Components.h)(0x680A2719)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_adc.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_can.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_dbg.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_dma.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_fmc.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_gpio.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_misc.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_pmu.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_rcu.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_timer.h)(0x67A458EE)
+I (Device\smk_sensor.h)(0x6823F09A)
+I (Device\adc.h)(0x683973DE)
+I (Device\co_sensor.h)(0x683973E0)
+I (Device\temperature_sensor.h)(0x681EFC7B)
+I (Device\si2c.h)(0x68074B11)
+I (Device\log.h)(0x68C3FB94)
+I (Device\led.h)(0x6807009F)
+I (Device\can.h)(0x68107865)
+F (.\Device\log.c)(0x68C3FB94)(--c99 --gnu -c --cpu Cortex-M4.fp.sp -g -O0 --apcs=interwork --split_sections -I .\Firmware\CMSIS -I .\Firmware\CMSIS\GD\GD32F4xx\Include -I .\Main -I .\Firmware\GD32F4xx_standard_peripheral\Include -I .\System -I .\Device-ID:\Keil_v5\ARM\Packs\GigaDevice\GD32F4xx_DFP\3.2.0\Device\F4XX\Include-D__UVISION_VERSION="541" -DGD32F407 -DGD32F407-o .\objects\log.o --omf_browse .\objects\log.crf --depend .\objects\log.d)
+I (Device\log.h)(0x68C3FB94)
+I (.\System\system.h)(0x681EFFF0)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (D:\Keil_v5\ARM\ARMCC\include\string.h)(0x5E8E3CC2)
+I (.\System\systick.h)(0x67A458EE)
+I (.\Firmware\CMSIS\GD\GD32F4xx\Include\gd32f4xx.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cm4.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cmInstr.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cmFunc.h)(0x67A458EF)
+I (.\Firmware\CMSIS\core_cm4_simd.h)(0x67A458EF)
+I (.\Firmware\CMSIS\GD\GD32F4xx\Include\system_gd32f4xx.h)(0x67A458EF)
+I (.\Main\gd32f4xx_libopt.h)(0x6805D749)
+I (.\Main\RTE_Components.h)(0x680A2719)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_adc.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_can.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_dbg.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_dma.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_fmc.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_gpio.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_misc.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_pmu.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_rcu.h)(0x67A458EE)
+I (.\Firmware\GD32F4xx_standard_peripheral\Include\gd32f4xx_timer.h)(0x67A458EE)
+I (Device\temperature_sensor.h)(0x681EFC7B)
+I (Device\si2c.h)(0x68074B11)
+I (Device\co_sensor.h)(0x683973E0)
+I (Device\adc.h)(0x683973DE)
